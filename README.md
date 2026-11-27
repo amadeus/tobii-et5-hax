@@ -1,4 +1,4 @@
-# Tobii ET5 Center Fix
+# Tobii Eye Tracker 5 Center Fix
 
 A single-file Windows launcher for Tobii Eye Tracker 5 users who feel a bump or slowdown when slowly turning their head through the centered view. It applies the expression-fitting change that improved center crossings in DCS with OpenTrack.
 
