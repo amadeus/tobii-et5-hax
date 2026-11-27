@@ -6,7 +6,7 @@ A single-file Windows launcher for Tobii Eye Tracker 5 users who feel a bump or 
 
 Use 64-bit Windows with .NET Framework 4.8 or later and the Tobii Eye Tracker 5 runtime **1.133.0.30004**. The launcher checks the installed runtime before applying the change.
 
-1. Download [TobiiCenterFix.exe](releases/v1.0.0/TobiiCenterFix.exe) or extract the [release ZIP](releases/v1.0.0/TobiiCenterFix.zip). The EXE is the only file you need to share.
+1. Download [TobiiCenterFix.exe](releases/v1.0.0/TobiiCenterFix.exe) or extract the [release ZIP](releases/v1.0.0/TobiiCenterFix.zip). The EXE is the only file you need.
 2. Double-click the EXE and approve the Windows administrator prompt. The launcher applies the fix automatically and displays **Center fix is active** after it verifies the running service.
 3. Use OpenTrack and DCS as usual. You can launch the fix while both are running. Switching runtimes briefly interrupts tracking.
 
